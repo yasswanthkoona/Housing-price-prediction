@@ -1,0 +1,15 @@
+## 🛠 Tools Used
+
+- **Python 3.10** – Core programming language for implementation  
+- **Jupyter Notebook** – Interactive environment for coding and documentation  
+- **Pandas & NumPy** – Data handling, cleaning, and numerical operations  
+- **Matplotlib & Seaborn** – Data visualization and plotting  
+- **Scikit‑Learn** – Machine learning models (Linear Regression, Polynomial Regression)  
+- **Pickle** – Model persistence for saving and loading trained models  
+- **CLI (Command Line Interface)** – Deployment interface for predictions  
+## 💻 Technologies Used
+
+- Machine Learning (Regression techniques)  
+- Data Preprocessing (Encoding, Scaling, Train-Test Split)  
+- Model Evaluation (R², MAE, Scatter Plots)  
+- Deployment (CLI prediction function with saved models)  
